@@ -1,0 +1,151 @@
+/**
+ * @file: profile.config.ts
+ * @author: Saurabh Kumar Verma
+ * @summary: A performance-driven Web Developer specializing in scalable UI and full-stack integrations.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "React.js",        // 90%
+    "JavaScript (ES6+)", // 90%
+    "Tailwind CSS",    // 85%
+    "HTML5/CSS3",      // 90%
+  ],
+  backend: [
+    "REST APIs",       // 85%
+    "Firebase",        // 75%
+    "PHP (Basics)",    // 60%
+  ],
+  cms_ecommerce: [
+    "Shopify (Liquid)", // 85%
+    "WordPress",        // 80%
+    "WooCommerce",      // 75%
+  ],
+  tools: ["Git/GitHub", "Postman", "VS Code", "WP Engine", "Shopify Partners"]
+};
+
+// --------------------------------------------------
+// 2. EXPERIENCE LOG (Reverse Chronological)
+// --------------------------------------------------
+
+class ProfessionalHistory {
+  
+  /** * CURRENT ROLE
+   * @period 2024 - Present 
+   */
+  public async AIML_Polestar(): Promise<Impact> {
+    const role = "Associate Software Engineer";
+    
+    // Key Achievements
+    const product = "Petal Care Healthcare Platform";
+    const development = "Built scalable UI components + REST API integrations";
+    const workflows = "Patient management & assessment systems";
+    
+    const collaboration = this.teamwork(["Backend Team", "UI/UX Team"]);
+    
+    return { role, product, development, workflows, collaboration };
+  }
+
+  /** * PREVIOUS ROLE
+   * @period 2023 - 2024
+   */
+  public Growthx_Solution(): void {
+    this.role = "Web Developer Intern";
+    this.focus = "Shopify & Frontend Development";
+    
+    // Developed Shopify themes using Liquid + React
+    // Improved performance, CRO & mobile responsiveness
+  }
+}
+
+// --------------------------------------------------
+// 3. PROJECTS (REAL-WORLD BUILDS)
+// --------------------------------------------------
+
+interface Project {
+  name: string;
+  tech: string;
+  highlights: string[];
+}
+
+const projects: Project[] = [
+  {
+    name: "Petal Care",
+    tech: "React, Tailwind CSS, REST APIs",
+    highlights: [
+      "Healthcare platform with patient workflows",
+      "Secure authentication & dynamic forms",
+      "PDF generation & multimedia uploads"
+    ]
+  },
+  {
+    name: "Employee Management System",
+    tech: "React, Vite, Tailwind CSS",
+    highlights: [
+      "Role-Based Access Control (RBAC)",
+      "Separate dashboards for admin & employees",
+      "State management using Context API + localStorage"
+    ]
+  },
+  {
+    name: "Toan (Shopify Store)",
+    tech: "Shopify, Liquid",
+    highlights: [
+      "High-performance storefront",
+      "Mobile optimization",
+      "Payment & shipping configurations"
+    ]
+  },
+  {
+    name: "Noma Renovation",
+    tech: "WordPress",
+    highlights: [
+      "SEO-optimized service website",
+      "Lead generation forms",
+      "Responsive UI/UX"
+    ]
+  }
+];
+
+// --------------------------------------------------
+// 4. EDUCATION
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  ["GITA Autonomous College", "B.Tech Computer Science (SGPA: 8.69) | 2021–2025"],
+  ["Jean Paul’s High School", "Intermediate (72.6%) | 2021"],
+  ["Jean Paul’s High School", "Matriculation (73%) | 2019"]
+]);
+
+// --------------------------------------------------
+// 5. PROFESSIONAL SUMMARY
+// --------------------------------------------------
+
+const summary = `
+Web Developer with 1+ year of experience building scalable and high-performance web applications.
+Skilled in React.js, JavaScript (ES6+), Tailwind CSS, and REST API integrations.
+Experienced in Shopify & WordPress development, UI/UX optimization, and end-to-end deployment workflows.
+`;
+
+// --------------------------------------------------
+// EXPORT INSTANCE
+// --------------------------------------------------
+
+export default new ProfessionalHistory();
+
+
+```bash
+# TERMINAL OUTPUT
+# ---------------------------------------
+$ saurabh --status
+> Status: Open to Opportunities
+> Role: Web Developer / Frontend Engineer
+> Experience: 1+ Year
+> Location: India / Remote
+> Core Stack: React + Shopify + WordPress
+> Loading Projects... [||||||||||] 100%
+> Ready.

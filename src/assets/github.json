@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "title": "E-Commerce React App",
+    "desc": "A fully responsive e-commerce web app built with React featuring product listing, cart functionality, and Stripe payment integration.",
+    "tags": ["React", "JavaScript", "Stripe", "CSS"],
+    "repo_link": "https://github.com/username/ecommerce-react-app",
+    "demo_link": "https://ecommerce-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "title": "Task Manager API",
+    "desc": "A RESTful API for managing tasks with authentication, built using Node.js, Express, and MongoDB.",
+    "tags": ["Node.js", "Express", "MongoDB", "JWT"],
+    "repo_link": "https://github.com/username/task-manager-api",
+    "demo_link": "https://taskmanager-api-demo.onrender.com"
+  },
+  {
+    "id": 3,
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Portfolio Website",
+    "desc": "A modern personal portfolio website showcasing projects, skills, and contact form with email integration.",
+    "tags": ["HTML", "CSS", "JavaScript", "Netlify"],
+    "repo_link": "https://github.com/username/portfolio-website",
+    "demo_link": "https://portfolio-demo.netlify.app"
+  },
+  {
+    "id": 4,
+    "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd",
+    "title": "Chat Application",
+    "desc": "Real-time chat application using Socket.IO with private messaging and group chat features.",
+    "tags": ["Node.js", "Socket.IO", "React", "WebSockets"],
+    "repo_link": "https://github.com/username/chat-app",
+    "demo_link": "https://chatapp-demo.vercel.app"
+  },
+  {
+    "id": 5,
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
+    "title": "AI Blog Generator",
+    "desc": "An AI-powered blog generator using OpenAI API to create SEO-friendly blog content.",
+    "tags": ["OpenAI", "Next.js", "AI", "Tailwind CSS"],
+    "repo_link": "https://github.com/username/ai-blog-generator",
+    "demo_link": "https://ai-blog-demo.vercel.app"
+  }
+]

@@ -1,0 +1,11 @@
+.cli{
+    height: 100%;
+    border: none;
+    // padding: 0;
+    // margin: 0;
+    overflow: auto;
+
+    div[name = "react-console-emulator"]{
+        height: 100%;
+    }
+}
