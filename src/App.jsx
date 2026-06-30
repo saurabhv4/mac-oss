@@ -5,7 +5,7 @@ import Nav from './Components/Nav'
 import Github from './Components/Window/Github'
 import Note from './Components/Window/Note'
 import Resume from './Components/Window/Resume'
-import Spotify from './Components/Window/spotify'
+import Spotify from './Components/Window/Spotify'
 import Cli from './Components/Window/Cli'
 
 const App = () => {
